@@ -1,7 +1,7 @@
 /* 极简离线缓存：stale-while-revalidate。
    首次联网打开后，同源 GET（含导航到本 HTML 与 assets/ 下的 GLB）即被缓存，之后可离线运行。
    仅 http(s) 下由页面注册，file:// 直开不会加载本文件。 */
-var CACHE = 'zs-scrapyard-v13'; // v13：BUILD 38 手机适配修复（菜单/暂停/引导/商店/军械库/HUD 短横屏布局）；换缓存名让已安装的离线版拿到新版本
+var CACHE = 'zs-scrapyard-v14'; // v14：BUILD 39 旋转适配修复（取消自动方向锁定 + 多事件视口同步 + 强制横屏按钮）；换缓存名让已安装的离线版拿到新版本
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (k) {
