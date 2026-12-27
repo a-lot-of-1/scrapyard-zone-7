@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 与界面主题 E（石墨玻璃 + 信号橙）一致 -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1e26"/>
+      <stop offset="1" stop-color="#0c0e12"/>
+    </linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffa04a"/>
+      <stop offset="1" stop-color="#ff6a1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="26" y="26" width="460" height="460" rx="92" fill="none" stroke="#f2efe9" stroke-opacity=".16" stroke-width="6"/>
+  <rect x="104" y="366" width="304" height="14" rx="7" fill="url(#o)"/>
+  <path d="M150 366V214l106-74 106 74v152" fill="none" stroke="#f2efe9" stroke-opacity=".9" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="256" cy="286" r="40" fill="url(#o)"/>
+  <path d="M256 206v48M232 230h48" stroke="#3ed6c4" stroke-width="14" stroke-linecap="round"/>
+</svg>

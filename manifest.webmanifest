@@ -1,0 +1,15 @@
+{
+  "name": "砸撕你个逼样 · 废料场第七区",
+  "short_name": "砸撕",
+  "description": "废料场第七区 · 浏览器 3D 射击",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c0e12",
+  "theme_color": "#0c0e12",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
